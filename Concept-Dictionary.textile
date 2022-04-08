@@ -1,4 +1,4 @@
-User: Any user of the system. Can be buyer, seller, manager.
+**User**: Any user of the system. Can be buyer, seller, manager.
 Guest: A user of the system who didn't log in.
 Market: accesses the entire system and performs the operations of the system.
 Founder: A user that opened a store, can appoint another store owner.
