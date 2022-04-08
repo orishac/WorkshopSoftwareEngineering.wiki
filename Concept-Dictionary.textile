@@ -1,24 +1,24 @@
 **User**: Any user of the system. Can be buyer, seller, manager.
-Guest: A user of the system who didn't log in.
-Market: accesses the entire system and performs the operations of the system.
-Founder: A user that opened a store, can appoint another store owner.
-Purchase policy: defines who is allowed to buy products in the store, what are the possible
+**Guest**: A user of the system who didn't log in.
+**Market**: accesses the entire system and performs the operations of the system.
+**Founder**: A user that opened a store, can appoint another store owner.
+**Purchase policy**: defines who is allowed to buy products in the store, what are the possible
                               purchase routes, And what are the rules that apply to them.
-Purchase type: There are several options for purchasing products in the store. 
+**Purchase type**: There are several options for purchasing products in the store. 
                             Different products can be sold in different types of purchase, as long as the
                             type of purchase is made possible by the purchase policy.
-Discount type: defines who is eligible for a discount, what types of discount are available,
+**Discount type**: defines who is eligible for a discount, what types of discount are available,
                             and what the applicable rules are on them.
-Subscriber: A user that is registered, and performed a successful logging-in.
-Store Owner: assigned by founder of the store to be owner.
-Store Manager: A user that was assigned by a store owner. Has permissions that the store
+**Subscriber**: A user that is registered, and performed a successful logging-in.
+**Store Owner**: assigned by founder of the store to be owner.
+**Store Manager**: A user that was assigned by a store owner. Has permissions that the store
                             owner who assigned him gave him.
-System Manager: A user that is responsible for all the other users and stores of the system.
+**System Manager**: A user that is responsible for all the other users and stores of the system.
                                 Also, is responsible for external services such as product supply and debt
                                 collection.
-Bag: The bag of a user is specific to one store and has all the products which the user
+**Bag**: The bag of a user is specific to one store and has all the products which the user
          selected and hasn't completed their purchase yet. 
-Cart: The cart of a user is composed of all the shopping bags a user has.
-Store-Stock: All of the products a specific store has.
-Request System: Request to an external system will be made through the request system.
-Transaction: Completed purchase of a user. 
+**Cart**: The cart of a user is composed of all the shopping bags a user has.
+**Store-Stock**: All of the products a specific store has.
+**Request System**: Request to an external system will be made through the request system.
+**Transaction**: Completed purchase of a user. 
