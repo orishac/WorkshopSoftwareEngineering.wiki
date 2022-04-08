@@ -1,3 +1,0 @@
-This file contains the Version0 artifacts
-(https://github.com/orishac/WorkshopSoftwareEngineering/files/8450419/version0.docx)
-
