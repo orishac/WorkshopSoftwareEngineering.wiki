@@ -1,4 +1,5 @@
-Correctness Responsibilities:
+**Correctness Responsibilities:**
+
 1.When the ManagerFacade receives a request for new User, it will check if a user with such a username already exists.
 
 2.The system will be initialized with a hardcoded SystemManager (which will be a Subscriber).
