@@ -388,12 +388,12 @@ Post-conditions: The new product is now available at the store stock.
 
 Main flow:
            1- The store owner chooses the "add new product" option to the store's stock.                  
-              2- The store owner fills in the appropriate fields for the new product.
+           2- The store owner fills in the appropriate fields for the new product.
            3- The new product has been successfully added to the store stock. 
 Alternative flow: 
            1- The store owner chooses the "add new product" option to the store's stock.
-             2- The store owner fills in the invalid fields for the new product.
-          3- The store owner is denied and doesn't get approver to add the new product.
+           2- The store owner fills in the invalid fields for the new product.
+           3- The store owner is denied and doesn't get approver to add the new product.
 
 Positive test: The store owner adds new product with valid information.
 
@@ -409,7 +409,7 @@ Post-conditions: The product is not available anymore at the store stock.
 
 Main flow: 
      1- The store owner choose the "Remove product" option.              
-             2- The product was removed from the store stock.  
+     2- The product was removed from the store stock.  
 Alternative flow: - None
 
 Positive test: The store owner removes a product from the store stock.
@@ -442,8 +442,8 @@ Pre-conditions: The discount and the purchase does not exist.
 Post-conditions: The new purchase and discount exist in the store.
 
 Main flow: 
-           1- The store owner defines new type of discount\purchase that can be available.     
-           2- The new type discount\purchase is added to the store options of purchases.           
+          1- The store owner defines new type of discount\purchase that can be available.     
+          2- The new type discount\purchase is added to the store options of purchases.           
 Alternative flow: 
           1- The store owner defines new type of purchase or discount that isn’t available.               
           2- The store owner gets denied and doesn't add the new type of discount/purchase. 
@@ -463,8 +463,8 @@ Main flow:
      1- The store owner chooses type of purchase or discount to update.              
      2- The store owner updates the relevant fields of the type or discount.           
 Alternative flow: 
-          1- The store owner chooses an invalid type of purchase or discount to update.        
-          2- The store owner gets denied and doesn't edit the type of the discount/purchase.
+     1- The store owner chooses an invalid type of purchase or discount to update.        
+     2- The store owner gets denied and doesn't edit the type of the discount/purchase.
 
 Positive test: The store owner tries to edit legally a type of purchase or discount.
 
@@ -498,8 +498,8 @@ Main flow:
           2- The store owner defines new type of purchase or discount for the chosen product. 
           3- The new type or discount is added to the chosen product.    
 Alternative flow: 
-           1- The store owner chooses a product.
-           2- The store owner defines an invalid type of purchase or discount for the chosen product.
+          1- The store owner chooses a product.
+          2- The store owner defines an invalid type of purchase or discount for the chosen product.
 
 Positive test: The store owner tries to add new legal type of purchase or discount for some product.
 
@@ -517,9 +517,9 @@ Main flow:
           2- The store owner chooses type of purchase or discount to update for the chosen product.
           3- The store owner updates the relevant fields of the chosen type or discount.    
 Alternative flow: 
-           1- The store owner chooses a product.
-           2- The store owner chooses an invalid type of purchase discount to update for the chosen product.
-           3- The store owner gets denied and doesn't edit the type of the discount/purchase.
+          1- The store owner chooses a product.
+          2- The store owner chooses an invalid type of purchase discount to update for the chosen product.
+          3- The store owner gets denied and doesn't edit the type of the discount/purchase.
 
 Positive test: The store owner tries to edit the type of purchase or discount for a product with a legal policy.
 Negative test: The store owner tries to edit the type of purchase or discount for a product with an illegal policy.
