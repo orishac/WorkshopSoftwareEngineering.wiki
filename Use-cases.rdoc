@@ -1,5 +1,5 @@
 Use cases & acceptances tests:
-Part 1 – System:
+== Part 1 – System
 1.1 - System initialization:
 Actor: The System.
 Pre–conditions: None.
@@ -124,7 +124,7 @@ Negative test: Make an action that isn't requires the user to be notified about 
 
 
 
-Part 2 – Guest buyer:
+== Part 2 – Guest buyer:
 2.1 Guest Login
 Actor: User.
 Pre-conditions: User not logged as guest user already.
