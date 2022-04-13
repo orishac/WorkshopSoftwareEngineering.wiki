@@ -15,7 +15,9 @@ Main flow:
 Alternative flow:
           1- Failed to create connection to payment/suppliers.
           2- Close the system.
+
 Positive test: Initialize the system when all the connections to the external systems are available.
+
 Negative test: Initialize the system when at least one connection to the external systems aren’t available.
 
 === 1.2 – Change/Swap/Add external system support
@@ -35,7 +37,9 @@ Alternative flow:
           2- Change the system to another system that isn’t available.
           3- Send an appropriate request to the system.
           4- Get an error.
+
 Positive test: Change an external support system and checks for its availability.
+
 Negative test: Change an external support system to unavailable support system.
 
 === 1.3 – Payment
@@ -55,7 +59,9 @@ Alternative flow:
            2- Send the request to the payment system.
            3- Get back an error.
            4- show the error to the user.
+
 Positive test: Make a valid payment request and send it to the payment system.
+
 Negative test: Make an invalid payment request and send it to the payment system.
 
 === 1.4 – Supply
@@ -74,13 +80,12 @@ Alternative flow:
           1- Make a request for supply.
           2- Send the request to the supply system.
           3- Get an error from the supply system or get decline from the supplier.
+
 Positive test: Make a valid supply request and send it to the supply system.
+
 Negative test: Make an invalid supply request and send it to the supply system. 
+
 Negative test: Make a valid supply request, send it to the supply system and get declined from the supplier.
-
-
-
-
 
 
 === 1.5 – Real-Time Notification
@@ -100,7 +105,9 @@ Alternative flow:
           2. An action related to the user happened.  
           3. An appropriate notification doesn't not generate. 
           4. The user it not notified.
+
 Positive test: Connect a user to the system and make an action that requires the user to be notified about it.
+
 Negative test: Connect a user to the system and make an action that doesn’t requires the user to be notified about it.
 
 === 1.6 – Saved Notification
@@ -120,7 +127,9 @@ Alternative flow:
           2- An appropriate notification doesn't generate.
           3- The user is connecting to the system.
           4- The notification isn't shown to the user.
+
 Positive test: Make an action that requires the user to be notified about it without the user being connected. Connect the user and checks if he got an appropriate notification.
+
 Negative test: Make an action that isn't requires the user to be notified about it without the user being connected. Connect the user and check that the user didn’t get any notification.
 
 
