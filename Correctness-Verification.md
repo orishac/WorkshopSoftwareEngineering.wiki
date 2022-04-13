@@ -19,7 +19,8 @@
 9. Whenever a product is initialized in the system, The ProductHandler class will check that the initial quantity of the product is a positive number. 
 When a user will purchase a product, a similar check will be done about the amount of the product the user wishes to buy compared to the quantity of the item in the stock.
 
-10.1. The debt collection will use the external payments system and will be done only upon an approved Transaction and will specify the details and the sum of the transaction.
+10.
+1. The debt collection will use the external payments system and will be done only upon an approved Transaction and will specify the details and the sum of the transaction.
 
 2.  a Transaction will have a field that describes its current state - approved, declined, not paid yet. These states will be determined based on approval from the payment and supply system. 
 
