@@ -309,18 +309,26 @@ Negative test: The user try to purchase without agree on the purchase type.
 == Part 3 – member
 === 3.1 – member logout
 Actor: User.
+
 Pre-condition: User is a member.
+
 Post-condition: User is a guest.
+
 Main flow:
               1- Changing user status from member to guest.
 Alternative flow: None.
+
 Positive test: User logged out.
+
 Negative test: None.
 
 === 3.2 – open a store
 Actor: User.
+
 Pre-condition: User is a member.
+
 Post-condition: A new store is open, and the user is the store owner.
+
 Main flow:
               1- User open the store with valid information.
               2- Create a new store.
@@ -328,19 +336,10 @@ Main flow:
 Alternative flow: 
               1- User open the store with invalid information.
               2- The user get blocked, and doesn't add a new store.
+
 Positive test:  User tries to open a new store with valid information.
+
 Negative test: User tries to open a new store with valid information.
-
-
-
-
-
-
-
-
-
-
-
 
 
 == Part 4 - Actions of a store owner
@@ -625,15 +624,20 @@ Negative test: The store owner requests the information about the purchase
 == Part 5 – store manager
 === 5.1 – actions according to permissions
 Actor: Store manager.
+
 Pre-condition: None.
+
 Post-condition: None.
+
 Main flow:
               1- The store manager choose an action which he has the permission to do.
               2- The store manager do that action.
 Alternative flow:
               1- The store manager choose an action which he hasn't have the permission to do.
               2- The store manager gets denied and doesn't make the action.
+
 Positive test: The store manager preforms an action he has the permission to do. 
+
 Negative test: The store manager preforms an action he hasn't have the permission to do.
 
 
@@ -641,19 +645,21 @@ Negative test: The store manager preforms an action he hasn't have the permissio
 == Part 6 – system manager
 === 6.4 – getting information on purchases history of stores and costumers
 Actor:  System manager. 
+
 Pre-condition: None.
+
 Post-condition: None.
+
 Main flow:
-              1- The system manager choose stores and customers which he wants to see their
-                   purchase history.          
+              1- The system manager choose stores and customers which he wants to see their purchase history.          
               2- The system manager gets the purchase history of the store/customer.
 Alternative flow:
-              1- The system manager chooses stores and customers which he wants to see their
-                   purchase history.  
+              1- The system manager chooses stores and customers which he wants to see their purchase history.  
               2- The system manager doesn't get any purchase information.
+
 Positive test: The system manager chooses a store/customer who have purchase history.
-Negative test: The system manager chooses a store/customer who doesn’t have purchase
-                          history.
+
+Negative test: The system manager chooses a store/customer who doesn’t have purchase history.
 
 
 
@@ -664,8 +670,11 @@ Negative test: The system manager chooses a store/customer who doesn’t have pu
 == Part 7 – purchase and discounts
 === 7.1 – purchase
 Actors: User, store owner, store manager.
+
 Pre-condition: None.
+
 Post-condition: The user pay the amount of the purchase or decline.
+
 Main flow:
               1- The user choose a purchase option and go through the instruction of the option.
               2- The user get the final amount to pay. 
@@ -678,21 +687,25 @@ Alternative flow:
               3- The transaction details get transfer to the payment system.
               4- The payment system disapproves the transaction.
               5- The user gets the disapproval.
-Positive test: The user choose a purchase option, get the final amount, enters his payment
-                         details, and the payment system approve his payment.
-Negative test: The user choose a purchase option, get the final amount, enters his payment
-                         details, and the payment system disapprove his payment.
+
+Positive test: The user choose a purchase option, get the final amount, enters his payment details, and the payment system approve his payment.
+
+Negative test: The user choose a purchase option, get the final amount, enters his payment details, and the payment system disapprove his payment.
 
 === 7.2 – discount
 Actor: Store owner.
+
 Pre-condition: None.
+
 Post-condition: The discount was added to the products\store.
+
 Main flow:
               1- The store owner choose the discount details.
               2- The store owner add the discount to the products\store.
 Alternative flow: None.
-Positive test: The store owner choose the discount details, and the discount is added to the
-                         products\store.
+
+Positive test: The store owner choose the discount details, and the discount is added to the products\store.
+
 Negative test: None.
 
 
@@ -705,8 +718,11 @@ Negative test: None.
 == Part 8 – level service requirements
 === 8.1 - consistency
 Actor: The system.
+
 Pre-condition: None.
-Post-condition: All the correctness constrains are taking place.  
+
+Post-condition: All the correctness constrains are taking place. 
+ 
 Main flow:
               1- An action in the system preformed.
               2- All the correctness constrains are taking place.
@@ -715,16 +731,23 @@ Alternative flow:
               1- An action in the system preformed.
               2- At least one of the correctness constrains doesn't taking place.
               3- The system gets blocked until all the correctness constrains will take place
+
 Positive test: None.
+
 Negative test: None.
 
 === 8.2 - privacy
 Actor: The system.
+
 Pre-condition: None.
+
 Post-condition: None.
+
 Main flow:
               1- All the unique identification are not exposed to the users and cannot be recover.
 Alternative flow: None.
+
 Positive test: None.
+
 Negative test: None.
 
