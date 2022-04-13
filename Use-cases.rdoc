@@ -381,280 +381,273 @@ Negative test: User tries to open a new store with valid information.
 == Part 4 - Actions of a store owner
 === 4.1.1 – Add product
 Actors: store owner.
+
 Pre-conditions: The new product does not exist in the store stock.
+
 Post-conditions: The new product is now available at the store stock.
+
 Main flow:
-           1- The store owner chooses the "add new product" option to the store          stock.                  
+           1- The store owner chooses the "add new product" option to the store's stock.                  
               2- The store owner fills in the appropriate fields for the new product.
            3- The new product has been successfully added to the store stock. 
 Alternative flow: 
-           1- The store owner chooses the "add new product" option to the store
-                stock.
+           1- The store owner chooses the "add new product" option to the store's stock.
              2- The store owner fills in the invalid fields for the new product.
-          3- The store owner is denied and doesn't get approver to add the new
-               product.
+          3- The store owner is denied and doesn't get approver to add the new product.
+
 Positive test: The store owner adds new product with valid information.
+
 Negative test: The store owner tries to add a new product with negative price.
 
 
 === 4.1.2 – Remove product
 Actors: store owner.
+
 Pre-conditions: The product exists in the store stock.
+
 Post-conditions: The product is not available anymore at the store stock.
+
 Main flow: 
      1- The store owner choose the "Remove product" option.              
              2- The product was removed from the store stock.  
 Alternative flow: - None
-Positive test: The store owner removes a product from the store stock.
-Negative test: The store owner tries to remove product unsuccessfully.
 
+Positive test: The store owner removes a product from the store stock.
+
+Negative test: The store owner tries to remove product unsuccessfully.
 
 === 4.1.3 – Edit product
 Actors: store owner.
+
 Pre-conditions: The product exists in the store stock.
+
 Post-conditions: Update product details.
+
 Main flow: 
      1- The store owner choose the "Edit product" option.              
-             2- The product field update with valid details.  
+     2- The product field update with valid details.  
 Alternative flow: 
-1- The store owner chooses the "Edit product" option.                  
-             2- The product field update with invalid details.  
-Positive test: The store owner tries to update the product field with valid
-                        information.
-Negative test: The store owner tries to update the product fields with invalid
-                          information (like update the price to negative number).
+     1- The store owner chooses the "Edit product" option.                  
+     2- The product field update with invalid details. 
+ 
+Positive test: The store owner tries to update the product field with valid information.
+
+Negative test: The store owner tries to update the product fields with invalid information (like update the price to negative number).
 
 === 4.2.1 – Define types of discounts and purchase
 Actors: Store owner.
+
 Pre-conditions: The discount and the purchase does not exist.
+
 Post-conditions: The new purchase and discount exist in the store.
+
 Main flow: 
-           1- The store owner defines new type of discount\purchase that can be
-          available.     
-              2- The new type discount\purchase is added to the store options of
-     purchases.           
+           1- The store owner defines new type of discount\purchase that can be available.     
+           2- The new type discount\purchase is added to the store options of purchases.           
 Alternative flow: 
-          1- The store owner defines new type of purchase or discount that isn’t
-         available.               
-          2- The store owner gets denied and doesn't add the new type of
-               discount/purchase. 
+          1- The store owner defines new type of purchase or discount that isn’t available.               
+          2- The store owner gets denied and doesn't add the new type of discount/purchase. 
+
 Positive test: The store owner tries to add a new legal type of purchase\discount
+
 Negative test: The store owner tries to add an illegal type of purchase\discount.
 
 === 4.2.2 – Edit types of discounts and purchase
 Actors: Store owner.
+
 Pre-conditions: The discount and the purchase does exist in the store.
+
 Post-conditions: The type of purchase or discount is now updated.
+
 Main flow: 
      1- The store owner chooses type of purchase or discount to update.              
-             2- The store owner updates the relevant fields of the type or
-     discount.           
+     2- The store owner updates the relevant fields of the type or discount.           
 Alternative flow: 
-          1- The store owner chooses an invalid type of purchase or discount to
-          update.        
-          2- The store owner gets denied and doesn't edit the type of the
-               discount/purchase.
+          1- The store owner chooses an invalid type of purchase or discount to update.        
+          2- The store owner gets denied and doesn't edit the type of the discount/purchase.
+
 Positive test: The store owner tries to edit legally a type of purchase or discount.
+
 Negative test: The store owner tries to set illegal type of purchase or discount.
 
 === 4.2.3 – Edit types of discounts and purchase
 Actors: Store owner.
+
 Pre-conditions: The discount and the purchase does exist in the store.
+
 Post-conditions: The type of purchase or discount is now updated.
+
 Main flow: 
-          1- The store owner gets the types of purchase and discount that are
-          available at the store.              
+          1- The store owner gets the types of purchase and discount that are available at the store.              
 Alternative flow: 
-          1- The store owner doesn't get any discounts/purchase because there is
-               none.
- Positive test: The user requests the purchase and discount policies, and the
-                         policies exist. 
-Negative test: The user requests the purchase and discount policies and the are
-                          no policies.
+          1- The store owner doesn't get any discounts/purchase because there is none.
+
+Positive test: The user requests the purchase and discount policies, and the policies exist. 
+
+Negative test: The user requests the purchase and discount policies and the are no policies.
+
 === 4.2.4 – Define types of purchase and discount for product
 Actors: Store owner.
+
 Pre-conditions: The new type of purchase or discount doesn’t exist for the chosen product.
+
 Post-conditions: The new type of purchase or discount exists for the chosen product.
+
 Main flow: 
           1- The store owner chooses a product.   
           2- The store owner defines new type of purchase or discount for the chosen product. 
           3- The new type or discount is added to the chosen product.    
 Alternative flow: 
            1- The store owner chooses a product.
-           2- The store owner defines an invalid type of purchase or discount for the chosen
-               product.
-Positive test: The store owner tries to add new legal type of purchase or discount for some
-                         product.
-Negative test: The store owner tries to add an illegal type of purchase or discount for some
-                           product.
+           2- The store owner defines an invalid type of purchase or discount for the chosen product.
+
+Positive test: The store owner tries to add new legal type of purchase or discount for some product.
+
+Negative test: The store owner tries to add an illegal type of purchase or discount for some product.
 
 === 4.2.5 – Edit types of purchase and discount for product
 Actors: Store owner.
+
 Pre-conditions: The type of purchase or discount exists for the chosen product.
-Post-conditions: The new type of purchase or discount exists for the chosen
-                               product.
+
+Post-conditions: The new type of purchase or discount exists for the chosen product.
+
 Main flow: 
           1- The store owner chooses a product.  
-          2- The store owner chooses type of purchase or discount to update for the
-               chosen product.
-          3- The store owner updates the relevant fields of the chosen type or
-                discount.    
+          2- The store owner chooses type of purchase or discount to update for the chosen product.
+          3- The store owner updates the relevant fields of the chosen type or discount.    
 Alternative flow: 
            1- The store owner chooses a product.
-                                2- The store owner chooses an invalid type of purchase
-                discount to update for the chosen product.
-           3- The store owner gets denied and doesn't edit the type of the
-               discount/purchase.
-Positive test: The store owner tries to edit the type of purchase or discount for a
-                         product with a legal policy.
-Negative test: The store owner tries to edit the type of purchase or discount for
-                          a product with an illegal policy.
+           2- The store owner chooses an invalid type of purchase discount to update for the chosen product.
+           3- The store owner gets denied and doesn't edit the type of the discount/purchase.
 
-
-
-
-
-
-
+Positive test: The store owner tries to edit the type of purchase or discount for a product with a legal policy.
+Negative test: The store owner tries to edit the type of purchase or discount for a product with an illegal policy.
 
 
 === 4.2.6 – Get types of purchase and discount for products
 Actors: Store owner.
+
 Pre-conditions: There are products in the store.
+
 Post-conditions: - None.
+
 Main flow: 
           1- The store owner chooses products that have restrictions.   
-          2- The store owner gets all the types of purchase and discount that are
-          available for the chosen products.    
-          3- The store owner updates the relevant fields of the chosen type or
-               discount.    
+          2- The store owner gets all the types of purchase and discount that are available for the chosen products.    
+          3- The store owner updates the relevant fields of the chosen type or discount.    
 Alternative flow: 
           1- The store owner chooses products that don’t have restrictions.
-                            2- The store owner doesn't get any information.
-Positive test: The store owner requests the purchase and discount policy for the
-                         products when the policies exist.
-Negative test: The store owner requests the purchase and discount policy for the
-                          products when there are no policies.
+          2- The store owner doesn't get any information.
+
+Positive test: The store owner requests the purchase and discount policy for the products when the policies exist.
+
+Negative test: The store owner requests the purchase and discount policy for the products when there are no policies.
 
 
 === 4.4– Appointment of a new store owner.
 Actors: Store owner.
-Pre-conditions: The chosen user is a member and is not already a store owner
-                             of the same store as the actor.
-Post-conditions: The chosen member is now also a store owner of the same
-                              store as the actor.
+
+Pre-conditions: The chosen user is a member and is not already a store owner of the same store as the actor.
+Post-conditions: The chosen member is now also a store owner of the same store as the actor.
+
 Main flow: 
           1- The store owner chooses a member.   
           2- The store owner appoints the chosen member to be store owner. 
 Alternative flow: 
-          1- The store owner chooses a member that is already a store owner of
-               the store.
-          2- The store owner gets denied and doesn't add the member as a store
-               owner to this store.
-Positive test: The store owner tries to appoint a user that is not already a store
-                        owner of the same store.
-Negative test: The store owner tries to appoint a user that is already a store
-                          owner of the same store.
+          1- The store owner chooses a member that is already a store owner of the store.
+          2- The store owner gets denied and doesn't add the member as a store owner to this store.
 
+Positive test: The store owner tries to appoint a user that is not already a store owner of the same store.
 
-
-
-
-
-
-
-
+Negative test: The store owner tries to appoint a user that is already a store owner of the same store.
 
 
 === 4.6– Appointment of a new store manager.
 Actors: Store owner.
-Pre-conditions: The chosen user is a member and is not already a store
-                             manager of the same store as the actor.
-Post-conditions: the chosen member is now a store manager of the same store
-                               as the actor.
+
+Pre-conditions: The chosen user is a member and is not already a store manager of the same store as the actor.
+
+Post-conditions: the chosen member is now a store manager of the same store as the actor.
+
 Main flow: 
            1- The store owner chooses a member.       
-           2- The store owner appoints the chosen member to be a beginner store
-                manager.
+           2- The store owner appoints the chosen member to be a beginner store manager.
 Alternative flow: 
-           1- The store owner chooses a member that is already a store manager of
-                the same store.
-           2- The store owner gets denied and doesn't add the member as a store
-                manager to this store.
-Positive test: The store owner tries to appoint a user that is not already a store
-                         manager of the same store.
-Negative test: The store owner tries to appoint a user that is already a store
-                           manager of the same store.
+           1- The store owner chooses a member that is already a store manager of the same store.
+           2- The store owner gets denied and doesn't add the member as a store manager to this store.
+
+Positive test: The store owner tries to appoint a user that is not already a store  manager of the same store.
+
+Negative test: The store owner tries to appoint a user that is already a store manager of the same store.
 
 === 4.7 – Define and update management options
 Actors: Store owner.
+
 Pre-conditions: The chosen store manager was appointed by the actor.
+
 Post-conditions: The chosen manager's management options are updated.
+
 Main flow: 
           1- The store owner chooses a store manager that he appoints.   
-          2- The store owner adds and updates the management options of the
-              chosen manager with valid options.
+          2- The store owner adds and updates the management options of the chosen manager with valid options.
 Alternative flow: 
           1- The store owner chooses a store manager that he appoints.
-          2- The store owner adds and updates the management options of the
-               chosen manager with invalid options.
-Positive test: The store owner tries to add or update the chosen manager's
-                         management options with legal ones.
-Negative test: The store owner tries to add or update the chosen manager's
-                          management options with illegal options (for example – he gives
-                          him the option to remove a store owner). 
+          2- The store owner adds and updates the management options of the chosen manager with invalid options.
 
+Positive test: The store owner tries to add or update the chosen manager's management options with legal ones.
 
-
-
-
-
-
-
+Negative test: The store owner tries to add or update the chosen manager's management options with illegal options (for example – he gives him the option to remove a store owner). 
 
 === 4.9 – Store closing
 Actors: Store owner.
+
 Pre-conditions: Existing store
-Post-conditions: The products of an inactive store are not included in the results
-                               of product search in the market and users who are not store
-                               owners or managers administrators cannot get information
-                               about a closed store.
+
+Post-conditions: The products of an inactive store are not included in the results of product search in the market and users who are not store owners or managers administrators cannot get information about a closed store.
+
 Main flow: 
           1- The store owner choose the option of "close store".
           2- The store close successfully.
 Alternative flow: 
           1- The store owner chooses the option of "close store".
           2- The store close unsuccessfully, there's no store to close.
-Positive test: The store owner requests to close the store and make it
-                         successfully.
-Negative test: The store owner requests to close the store and make it
-                          unsuccessfully.
+
+Positive test: The store owner requests to close the store and make it successfully.
+
+Negative test: The store owner requests to close the store and make it unsuccessfully.
 
 === 4.11 – Obtain information about officials and permissions
 Actors: Store owner.
+
 Pre-conditions: - None.
+
 Post-conditions: - None.
+
 Main flow: 
-          1- The store owner gets all the information about officials and what
-               permission managers have in the store.
+          1- The store owner gets all the information about officials and what permission managers have in the store.
+
 Alternative flow: - None.
-Positive test: The store owner requests and gets all the information about
-                        officials and what permission managers have in the store.
+
+Positive test: The store owner requests and gets all the information about officials and what permission managers have in the store.
+
 Negative test: - None.
 
 4.13 – Obtain information about purchase history.
 Actors: Store owner.
+
 Pre-conditions: - None.
+
 Post-conditions: - None.
+
 Main flow: 
-          1- The store owner gets all the information about the purchase history in
-               the store.
+          1- The store owner gets all the information about the purchase history in the store.
 Alternative flow: 
           1- The store owner doesn't get any purchase information.
-Positive test: The store owner requests the information about the purchase
-                         history from the store when purchases were made.
-Negative test: The store owner requests the information about the purchase
-                           history from the store when there no purchases were made.
+
+Positive test: The store owner requests the information about the purchase history from the store when purchases were made.
+
+Negative test: The store owner requests the information about the purchase history from the store when there no purchases were made.
 
 
 == Part 5 – store manager
