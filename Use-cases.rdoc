@@ -1,6 +1,6 @@
 Use cases & acceptances tests:
 == Part 1 – System
-1.1 - System initialization:
+=== 1.1 - System initialization
 Actor: The System.
 Pre–conditions: None.
 Post-conditions: Existence of all the necessary entities according to the correctness
@@ -18,7 +18,7 @@ Positive test: Initialize the system when all the connections to the external sy
 Negative test: Initialize the system when at least one connection to the external
                           systems aren’t available.
 
-1.2 – Change/Swap/Add external system support:
+=== 1.2 – Change/Swap/Add external system support
 Actor: The system.
 Pre-Conditions: None.
 Post-Conditions: The interface workflow works as expected.
@@ -38,7 +38,7 @@ Negative test: Change an external support system to unavailable support system.
 
 
 
-1.3 – Payment
+=== 1.3 – Payment
 Actor: The system.
 Pre-Conditions: The payment system is already initialized.
 Post-Conditions: Transfer the payment request successfully to the payment service.          
@@ -56,7 +56,7 @@ Alternative flow:
 Positive test: Make a valid payment request and send it to the payment system.
 Negative test: Make an invalid payment request and send it to the payment system.
 
-1.4 – Supply
+=== 1.4 – Supply
 Actor: The system.
 Pre-Conditions: The supply system is already initialized.
 Post-Conditions: Transfer the supply request successfully to the supply service and
@@ -80,7 +80,7 @@ Negative test: Make a valid supply request, send it to the supply system and get
 
 
 
-1.5 – Real-Time Notification
+=== 1.5 – Real-Time Notification
 Actor: The system.
 Pre-Conditions: User is logged in.
 Post-Conditions: A notification is shown for the user.
@@ -99,7 +99,7 @@ Positive test: Connect a user to the system and make an action that requires the
 Negative test: Connect a user to the system and make an action that doesn’t requires the
                           user to be notified about it.
 
-1.6 – Saved Notification
+=== 1.6 – Saved Notification
 Actor: The system.
 Pre-Conditions: User is registered to the system.
 Post-Conditions: When a non-guest user entering to the system, an notify that was saved
