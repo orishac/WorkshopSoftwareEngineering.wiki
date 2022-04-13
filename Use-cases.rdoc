@@ -136,8 +136,11 @@ Negative test: Make an action that isn't requires the user to be notified about 
 == Part 2 – Guest buyer:
 === 2.1 Guest Login
 Actor: User.
+
 Pre-conditions: User not logged as guest user already.
+
 Post-conditions: User is logged in as a guest.
+
 Main flow:
           1- User enters a unique username.
           2- User is now logged in to the system as a guest.
@@ -146,26 +149,36 @@ Alternative flow:
          2- While username is not unique:
              2.1- User enters username again.
          3- User is now logged in to the system as a guest.
+
 Positive test: The user tries to enter with a unique username.
+
 Negative test: The user tries to enter with a username that already exist.
 
 === 2.2 Guest disconnect
 Actor: User.
+
 Pre-conditions: User is logged in as a guest.
+
 Post-conditions: User is logged out of the system.
+
 Main flow:
           1- Guest logged out.
           2- Go back to start activity.
 Alternative flow: None.
+
 Positive test: The guest user tries to go back to the start activity.
-Negative test: The user isn’t connected as a guest tries to go back to the start 
-                          activity.
+
+Negative test: The user isn’t connected as a guest tries to go back to the start activity.
 
 === 2.3 Member register
 Actor: User.
+
 Pre-conditions: User logged in as guest.
+
 Post-conditions: The user is now a member but is still not logged in.
+
 Parameters: Personal Information, Password.
+
 Main flow:
            1- User enters personal information and password and try to register.
            2- Personal information and password get checked for correctness.
@@ -174,13 +187,19 @@ Alternative flow:
            1- User enters incorrect personal information and password and try to register.
            2- The user get banned from the system.
            3- The user is notify that his personal information were incorrect.
+
 Positive test: The user tries to register with its username and a new password.
+
 Negative test: The user tries to register with an existing username.
 === 2.4 Member Login
 Actor: User.
+
 Pre-conditions: User (who is a member) isn’t logged in as a member.
+
 Post-conditions: The user is logged in.
+
 Parameters: Username, Password.
+
 Main flow:
           1- User enters username and password and login.
           2- The username and password get checked for correctness.
@@ -190,41 +209,41 @@ Alternative flow:
           1- User enters username and password that does not match any registered member.
           2- The user get banned from the system.
           3- The user is notify that his username and password were incorrect.
-Positive test: The user is registered to the system and tries to login with his username and
-                         password.
-Negative test: The user is not registered to the system and tries to login with some
-                           username and password.
+
+Positive test: The user is registered to the system and tries to login with his username and password.
+
+Negative test: The user is not registered to the system and tries to login with some username and password.
 
 === 2.5. Get stores and product's information
 Actor: User.
+
 Pre-conditions: User is logged in.
+
 Post-conditions: None.
+
 Parameters: None.
+
 Main flow:
           1. For all stores registered in the system:
               1.1. show all store information.
           2. For each product in a store:
               2.1. show all product information.
 Alternative flow:
-          1. There are no stores registered in the system, and the user doesn’t get the
-               information.
-           2. There are no products registered in a store, and the user doesn’t get the
-               information
+          1. There are no stores registered in the system, and the user doesn’t get the information.
+          2. There are no products registered in a store, and the user doesn’t get the information
 Positive test: The user asks for the information about all the stores.
-Negative test: The user asks for the information about all the stores when there are.
-                             no stores.
 
-
-
-
-
+Negative test: The user asks for the information about all the stores when there are no stores.
 
 === 2.6 Search product
 Actor: User.
+
 Pre-conditions: User is logged in.
+
 Post-conditions: None.
-Parameters: Product name, Category, Key words, Price range, Product rating,
-                         Store rating.
+
+Parameters: Product name, Category, Key words, Price range, Product rating, Store rating.
+
 Main flow:
           1- For each product exists in the system's database:
               1.1. if a product matches the given parameters – display it and its information.
@@ -232,16 +251,20 @@ Main flow:
 Alternative flow:
           1- All the products don't match the parameters.
           2- The user doesn't get any product.
-Positive test: The user tries to search a product with a valid parameter of a product
-                         that exists in the system.
-Negative test: The user tries to search a product with invalid parameters – such that
-                          there aren’t any product that matches those parameters.
+
+Positive test: The user tries to search a product with a valid parameter of a product that exists in the system.
+
+Negative test: The user tries to search a product with invalid parameters – such that there aren’t any product that matches those parameters.
 
 === 2.7 Save product in cart
 Actor: User.
+
 Pre-conditions: User is logged in.
+
 Post-conditions: Bag of the given user contains the desired product.
+
 Parameters: Store information, Product information.
+
 Main flow:
           1. The user request to add the product to his bag.
           2. If the user doesn't have bag for this product's store – create it.
@@ -249,24 +272,35 @@ Main flow:
 Alternative flow:
           1. The user chooses to save an invalid product
           2. The product doesn't add to the user cart.
+
 Positive test: The user tries to add a product that exists in some store's stock.
+
 Negative test: The user tries to add a product that is out of stock in every store.
 
 === 2.8.1 Get cart information
 Actor: User.
+
 Pre-conditions: User is logged in.
+
 Post-conditions: None.
+
 Main flow:
            1- User request to get information on his personal cart.
            2- Display all bags and products in the user’s cart.
 Alternative flow:
            1. The user’s cart is empty, and the user doesn’t get any information.
+
 Positive test: The user requests to see his cart while the cart is not empty.
+
 Negative test: The user requests to see his cart while the cart is empty.
+
 === 2.8.2 Edit cart
 Actor: User.
+
 Pre-conditions: User is logged in.
+
 Post-conditions: The chosen product's fields are updated.
+
 Main flow:
           1- User request to get information on his personal cart.
           2- Display all bags and products in the user’s cart.
@@ -275,16 +309,22 @@ Main flow:
           5- The product's new updated information is saved to the database.
 Alternative flow:
           1- The user’s cart is empty, and the user doesn’t edit anything.
+
 Positive test: The user tries to remove an product from his cart.
-Negative test: The user tries to change the quantity of an product in his cart to be
-                           bigger than the stock's quantity.
+
+Negative test: The user tries to change the quantity of an product in his cart to be bigger than the stock's quantity.
 
 === 2.9 Purchase product
 connected to use case 7.1
+
 Actor: User, store-owner.
+
 Pre-conditions: User is logged in ,Payment system is initialized.
-post-conditions: cart is empty.
+
+Post-conditions: cart is empty.
+
 Parameters: Payment information.
+
 Main flow:
           1- All the products that are in the user's cart are in stock.
           2- The user entered his personal payment information and sends the payment request.
@@ -295,16 +335,12 @@ Main flow:
           5- If current user logged as “Member” add purchase to member’s purchase history.
 Alternative flow:
          1- product is not in stock – the user can't parches the product.
-Positive test: The user tries to pay for his cart with valid and correct payment
-                         information.
+
+Positive test: The user tries to pay for his cart with valid and correct payment information.
+
 Negative test: The user tries to pay for his cart with invalid payment information.
+
 Negative test: The user try to purchase without agree on the purchase type.
-
-
-
-
-
-
 
 == Part 3 – member
 === 3.1 – member logout
