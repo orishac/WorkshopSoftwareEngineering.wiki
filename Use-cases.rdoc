@@ -1,4 +1,3 @@
-Use cases & acceptances tests:
 == Part 1 – System
 === 1.1 - System initialization
 Actor: The System.
