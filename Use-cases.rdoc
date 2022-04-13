@@ -125,7 +125,7 @@ Negative test: Make an action that isn't requires the user to be notified about 
 
 
 == Part 2 – Guest buyer:
-2.1 Guest Login
+=== 2.1 Guest Login
 Actor: User.
 Pre-conditions: User not logged as guest user already.
 Post-conditions: User is logged in as a guest.
@@ -140,7 +140,7 @@ Alternative flow:
 Positive test: The user tries to enter with a unique username.
 Negative test: The user tries to enter with a username that already exist.
 
-2.2 Guest disconnect
+=== 2.2 Guest disconnect
 Actor: User.
 Pre-conditions: User is logged in as a guest.
 Post-conditions: User is logged out of the system.
@@ -152,7 +152,7 @@ Positive test: The guest user tries to go back to the start activity.
 Negative test: The user isn’t connected as a guest tries to go back to the start 
                           activity.
 
-2.3 Member register
+=== 2.3 Member register
 Actor: User.
 Pre-conditions: User logged in as guest.
 Post-conditions: The user is now a member but is still not logged in.
@@ -167,7 +167,7 @@ Alternative flow:
            3- The user is notify that his personal information were incorrect.
 Positive test: The user tries to register with its username and a new password.
 Negative test: The user tries to register with an existing username.
-2.4 Member Login
+=== 2.4 Member Login
 Actor: User.
 Pre-conditions: User (who is a member) isn’t logged in as a member.
 Post-conditions: The user is logged in.
@@ -186,7 +186,7 @@ Positive test: The user is registered to the system and tries to login with his 
 Negative test: The user is not registered to the system and tries to login with some
                            username and password.
 
-2.5. Get stores and product's information
+=== 2.5. Get stores and product's information
 Actor: User.
 Pre-conditions: User is logged in.
 Post-conditions: None.
@@ -210,7 +210,7 @@ Negative test: The user asks for the information about all the stores when there
 
 
 
-2.6 Search product
+=== 2.6 Search product
 Actor: User.
 Pre-conditions: User is logged in.
 Post-conditions: None.
@@ -228,7 +228,7 @@ Positive test: The user tries to search a product with a valid parameter of a pr
 Negative test: The user tries to search a product with invalid parameters – such that
                           there aren’t any product that matches those parameters.
 
-2.7 Save product in cart
+=== 2.7 Save product in cart
 Actor: User.
 Pre-conditions: User is logged in.
 Post-conditions: Bag of the given user contains the desired product.
@@ -243,7 +243,7 @@ Alternative flow:
 Positive test: The user tries to add a product that exists in some store's stock.
 Negative test: The user tries to add a product that is out of stock in every store.
 
-2.8.1 Get cart information
+=== 2.8.1 Get cart information
 Actor: User.
 Pre-conditions: User is logged in.
 Post-conditions: None.
@@ -254,7 +254,7 @@ Alternative flow:
            1. The user’s cart is empty, and the user doesn’t get any information.
 Positive test: The user requests to see his cart while the cart is not empty.
 Negative test: The user requests to see his cart while the cart is empty.
-2.8.2 Edit cart
+=== 2.8.2 Edit cart
 Actor: User.
 Pre-conditions: User is logged in.
 Post-conditions: The chosen product's fields are updated.
@@ -270,7 +270,8 @@ Positive test: The user tries to remove an product from his cart.
 Negative test: The user tries to change the quantity of an product in his cart to be
                            bigger than the stock's quantity.
 
-2.9 Purchase product – connected to use case 7.1
+=== 2.9 Purchase product
+connected to use case 7.1
 Actor: User, store-owner.
 Pre-conditions: User is logged in ,Payment system is initialized.
 post-conditions: cart is empty.
@@ -296,8 +297,8 @@ Negative test: The user try to purchase without agree on the purchase type.
 
 
 
-Part 3 – member:
-3.1 – member logout
+== Part 3 – member
+=== 3.1 – member logout
 Actor: User.
 Pre-condition: User is a member.
 Post-condition: User is a guest.
@@ -307,7 +308,7 @@ Alternative flow: None.
 Positive test: User logged out.
 Negative test: None.
 
-3.2 – open a store
+=== 3.2 – open a store
 Actor: User.
 Pre-condition: User is a member.
 Post-condition: A new store is open, and the user is the store owner.
@@ -333,8 +334,8 @@ Negative test: User tries to open a new store with valid information.
 
 
 
-Part 4 - Actions of a store owner:
-4.1.1 – Add product
+== Part 4 - Actions of a store owner
+=== 4.1.1 – Add product
 Actors: store owner.
 Pre-conditions: The new product does not exist in the store stock.
 Post-conditions: The new product is now available at the store stock.
@@ -352,7 +353,7 @@ Positive test: The store owner adds new product with valid information.
 Negative test: The store owner tries to add a new product with negative price.
 
 
-4.1.2 – Remove product
+=== 4.1.2 – Remove product
 Actors: store owner.
 Pre-conditions: The product exists in the store stock.
 Post-conditions: The product is not available anymore at the store stock.
@@ -364,7 +365,7 @@ Positive test: The store owner removes a product from the store stock.
 Negative test: The store owner tries to remove product unsuccessfully.
 
 
-4.1.3 – Edit product
+=== 4.1.3 – Edit product
 Actors: store owner.
 Pre-conditions: The product exists in the store stock.
 Post-conditions: Update product details.
@@ -379,7 +380,7 @@ Positive test: The store owner tries to update the product field with valid
 Negative test: The store owner tries to update the product fields with invalid
                           information (like update the price to negative number).
 
-4.2.1 – Define types of discounts and purchase
+=== 4.2.1 – Define types of discounts and purchase
 Actors: Store owner.
 Pre-conditions: The discount and the purchase does not exist.
 Post-conditions: The new purchase and discount exist in the store.
@@ -396,7 +397,7 @@ Alternative flow:
 Positive test: The store owner tries to add a new legal type of purchase\discount
 Negative test: The store owner tries to add an illegal type of purchase\discount.
 
-4.2.2 – Edit types of discounts and purchase
+=== 4.2.2 – Edit types of discounts and purchase
 Actors: Store owner.
 Pre-conditions: The discount and the purchase does exist in the store.
 Post-conditions: The type of purchase or discount is now updated.
@@ -412,7 +413,7 @@ Alternative flow:
 Positive test: The store owner tries to edit legally a type of purchase or discount.
 Negative test: The store owner tries to set illegal type of purchase or discount.
 
-4.2.3 – Edit types of discounts and purchase
+=== 4.2.3 – Edit types of discounts and purchase
 Actors: Store owner.
 Pre-conditions: The discount and the purchase does exist in the store.
 Post-conditions: The type of purchase or discount is now updated.
@@ -426,7 +427,7 @@ Alternative flow:
                          policies exist. 
 Negative test: The user requests the purchase and discount policies and the are
                           no policies.
-4.2.4 – Define types of purchase and discount for product
+=== 4.2.4 – Define types of purchase and discount for product
 Actors: Store owner.
 Pre-conditions: The new type of purchase or discount doesn’t exist for the chosen product.
 Post-conditions: The new type of purchase or discount exists for the chosen product.
@@ -443,7 +444,7 @@ Positive test: The store owner tries to add new legal type of purchase or discou
 Negative test: The store owner tries to add an illegal type of purchase or discount for some
                            product.
 
-4.2.5 – Edit types of purchase and discount for product
+=== 4.2.5 – Edit types of purchase and discount for product
 Actors: Store owner.
 Pre-conditions: The type of purchase or discount exists for the chosen product.
 Post-conditions: The new type of purchase or discount exists for the chosen
@@ -473,7 +474,7 @@ Negative test: The store owner tries to edit the type of purchase or discount fo
 
 
 
-4.2.6 – Get types of purchase and discount for products
+=== 4.2.6 – Get types of purchase and discount for products
 Actors: Store owner.
 Pre-conditions: There are products in the store.
 Post-conditions: - None.
@@ -492,7 +493,7 @@ Negative test: The store owner requests the purchase and discount policy for the
                           products when there are no policies.
 
 
-4.4– Appointment of a new store owner.
+=== 4.4– Appointment of a new store owner.
 Actors: Store owner.
 Pre-conditions: The chosen user is a member and is not already a store owner
                              of the same store as the actor.
@@ -521,7 +522,7 @@ Negative test: The store owner tries to appoint a user that is already a store
 
 
 
-4.6– Appointment of a new store manager.
+=== 4.6– Appointment of a new store manager.
 Actors: Store owner.
 Pre-conditions: The chosen user is a member and is not already a store
                              manager of the same store as the actor.
@@ -541,7 +542,7 @@ Positive test: The store owner tries to appoint a user that is not already a sto
 Negative test: The store owner tries to appoint a user that is already a store
                            manager of the same store.
 
-4.7 – Define and update management options
+=== 4.7 – Define and update management options
 Actors: Store owner.
 Pre-conditions: The chosen store manager was appointed by the actor.
 Post-conditions: The chosen manager's management options are updated.
@@ -567,7 +568,7 @@ Negative test: The store owner tries to add or update the chosen manager's
 
 
 
-4.9 – Store closing
+=== 4.9 – Store closing
 Actors: Store owner.
 Pre-conditions: Existing store
 Post-conditions: The products of an inactive store are not included in the results
@@ -585,7 +586,7 @@ Positive test: The store owner requests to close the store and make it
 Negative test: The store owner requests to close the store and make it
                           unsuccessfully.
 
-4.11 – Obtain information about officials and permissions
+=== 4.11 – Obtain information about officials and permissions
 Actors: Store owner.
 Pre-conditions: - None.
 Post-conditions: - None.
@@ -612,8 +613,8 @@ Negative test: The store owner requests the information about the purchase
                            history from the store when there no purchases were made.
 
 
-Part 5 – store manager:
-5.1 – actions according to permissions
+== Part 5 – store manager
+=== 5.1 – actions according to permissions
 Actor: Store manager.
 Pre-condition: None.
 Post-condition: None.
@@ -628,8 +629,8 @@ Negative test: The store manager preforms an action he hasn't have the permissio
 
 
 
-Part 6 – system manager:
-6.4 – getting information on purchases history of stores and costumers
+== Part 6 – system manager
+=== 6.4 – getting information on purchases history of stores and costumers
 Actor:  System manager. 
 Pre-condition: None.
 Post-condition: None.
@@ -651,8 +652,8 @@ Negative test: The system manager chooses a store/customer who doesn’t have pu
 
 
 
-Part 7 – purchase and discounts:
-7.1 – purchase
+== Part 7 – purchase and discounts
+=== 7.1 – purchase
 Actors: User, store owner, store manager.
 Pre-condition: None.
 Post-condition: The user pay the amount of the purchase or decline.
@@ -673,7 +674,7 @@ Positive test: The user choose a purchase option, get the final amount, enters h
 Negative test: The user choose a purchase option, get the final amount, enters his payment
                          details, and the payment system disapprove his payment.
 
-7.2 – discount
+=== 7.2 – discount
 Actor: Store owner.
 Pre-condition: None.
 Post-condition: The discount was added to the products\store.
@@ -692,8 +693,8 @@ Negative test: None.
 
 
 
-Part 8 – level service requirements:
-8.1- consistency
+== Part 8 – level service requirements
+=== 8.1 - consistency
 Actor: The system.
 Pre-condition: None.
 Post-condition: All the correctness constrains are taking place.  
@@ -708,7 +709,7 @@ Alternative flow:
 Positive test: None.
 Negative test: None.
 
-8.2- privacy
+=== 8.2 - privacy
 Actor: The system.
 Pre-condition: None.
 Post-condition: None.
