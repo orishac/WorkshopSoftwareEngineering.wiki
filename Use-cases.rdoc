@@ -2,9 +2,11 @@ Use cases & acceptances tests:
 == Part 1 – System
 === 1.1 - System initialization
 Actor: The System.
+
 Pre–conditions: None.
-Post-conditions: Existence of all the necessary entities according to the correctness
-                                 limitations.
+
+Post-conditions: Existence of all the necessary entities according to the correctness limitations.
+
 Main flow:
           1- Create a connection to the payment system.
           2- Create a connection to the suppliers.
