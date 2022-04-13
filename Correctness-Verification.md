@@ -21,11 +21,11 @@ When a user will purchase a product, a similar check will be done about the amou
 
 10-
 
-10.1- The debt collection will use the external payments system and will be done only upon an approved Transaction and will specify the details and the sum of the transaction.
+> 10.1- The debt collection will use the external payments system and will be done only upon an approved Transaction and will specify the details and the sum of the transaction.
 
-10.2- a Transaction will have a field that describes its current state - approved, declined, not paid yet. These states will be determined based on approval from the payment and supply system. 
+> 10.2- a Transaction will have a field that describes its current state - approved, declined, not paid yet. These states will be determined based on approval from the payment and supply system. 
 
-10.3- Only if a Transaction is approved, the money paid for the Transaction will be transferred to the seller, and the transfer will be done by the external payment system.
+> 10.3- Only if a Transaction is approved, the money paid for the Transaction will be transferred to the seller, and the transfer will be done by the external payment system.
 
 11- The User has associations to ProxyExternalSystem (this connection is described in the System Architecture Diagram), which will be connected through the RealExternalSystem class to the external systems. All User's requests to an external system will be go through the ProxyExternalSystem.
 
