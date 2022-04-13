@@ -15,15 +15,16 @@ Main flow:
 Alternative flow:
           1- Failed to create connection to payment/suppliers.
           2- Close the system.
-Positive test: Initialize the system when all the connections to the external systems
-                        are available.
-Negative test: Initialize the system when at least one connection to the external
-                          systems aren’t available.
+Positive test: Initialize the system when all the connections to the external systems are available.
+Negative test: Initialize the system when at least one connection to the external systems aren’t available.
 
 === 1.2 – Change/Swap/Add external system support
 Actor: The system.
+
 Pre-Conditions: None.
+
 Post-Conditions: The interface workflow works as expected.
+
 Main flow:
           1- Initialize an external support system.
           2- Change the system to another system.
@@ -37,14 +38,13 @@ Alternative flow:
 Positive test: Change an external support system and checks for its availability.
 Negative test: Change an external support system to unavailable support system.
 
-
-
-
 === 1.3 – Payment
 Actor: The system.
+
 Pre-Conditions: The payment system is already initialized.
-Post-Conditions: Transfer the payment request successfully to the payment service.          
-                               and getting back an indication If the payment was successful/unsuccessful.
+
+Post-Conditions: Transfer the payment request successfully to the payment service, and getting back an indication If the payment was successful/unsuccessful.
+
 Main flow:
            1- Make a payment request.
            2- Send the request to the payment system.
@@ -60,9 +60,11 @@ Negative test: Make an invalid payment request and send it to the payment system
 
 === 1.4 – Supply
 Actor: The system.
+
 Pre-Conditions: The supply system is already initialized.
-Post-Conditions: Transfer the supply request successfully to the supply service and
-                               getting back an indication if the supply request was approved/declined.
+
+Post-Conditions: Transfer the supply request successfully to the supply service and getting back an indication if the supply request was approved/declined.
+
 Main flow:
           1- Make a request for supply.
           2- Send the request to the supply system.
@@ -74,8 +76,7 @@ Alternative flow:
           3- Get an error from the supply system or get decline from the supplier.
 Positive test: Make a valid supply request and send it to the supply system.
 Negative test: Make an invalid supply request and send it to the supply system. 
-Negative test: Make a valid supply request, send it to the supply system and get declined
-                          from the supplier.
+Negative test: Make a valid supply request, send it to the supply system and get declined from the supplier.
 
 
 
@@ -84,8 +85,11 @@ Negative test: Make a valid supply request, send it to the supply system and get
 
 === 1.5 – Real-Time Notification
 Actor: The system.
+
 Pre-Conditions: User is logged in.
+
 Post-Conditions: A notification is shown for the user.
+
 Main flow:
           1. A user in connected to the system.
           2. An action related to the user happened.  
@@ -96,16 +100,16 @@ Alternative flow:
           2. An action related to the user happened.  
           3. An appropriate notification doesn't not generate. 
           4. The user it not notified.
-Positive test: Connect a user to the system and make an action that requires the user to be
-                         notified about it.
-Negative test: Connect a user to the system and make an action that doesn’t requires the
-                          user to be notified about it.
+Positive test: Connect a user to the system and make an action that requires the user to be notified about it.
+Negative test: Connect a user to the system and make an action that doesn’t requires the user to be notified about it.
 
 === 1.6 – Saved Notification
 Actor: The system.
+
 Pre-Conditions: User is registered to the system.
-Post-Conditions: When a non-guest user entering to the system, an notify that was saved
-                               for him will be shown to him.
+
+Post-Conditions: When a non-guest user entering to the system, an notify that was saved for him will be shown to him.
+
 Main flow:
           1- An action related to some non-guest user happened.  
           2- An appropriate notification is generate.
@@ -116,14 +120,8 @@ Alternative flow:
           2- An appropriate notification doesn't generate.
           3- The user is connecting to the system.
           4- The notification isn't shown to the user.
-Positive test: Make an action that requires the user to be notified about it without
-                         the user being connected. Connect the user and checks if he got an
-                         appropriate notification.
-Negative test: Make an action that isn't requires the user to be notified about it
-                          without the user being connected. Connect the user and check that
-                          the user didn’t get any notification.
-
-
+Positive test: Make an action that requires the user to be notified about it without the user being connected. Connect the user and checks if he got an appropriate notification.
+Negative test: Make an action that isn't requires the user to be notified about it without the user being connected. Connect the user and check that the user didn’t get any notification.
 
 
 == Part 2 – Guest buyer:
