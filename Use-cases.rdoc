@@ -743,7 +743,7 @@ Negative test: None.
 
 
 
-== Part 8 – level service requirements
+== Part 8 – service level requirements
 === 8.1 - consistency
 Actor: The system.
 
