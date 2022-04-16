@@ -12,7 +12,7 @@ Main flow:
           3- Initialize the store system.
           4- Create a system admin.
 Alternative flow:
-          1- Failed to create connection to payment/suppliers.
+          1- Failed to create a connection to payment/suppliers.
           2- Close the system.
 
 Positive test: Initialize the system when all the connections to the external systems are available.
@@ -37,9 +37,9 @@ Alternative flow:
           3- Send an appropriate request to the system.
           4- Get an error.
 
-Positive test: Change an external support system and checks for its availability.
+Positive test: Change an external support system and check for its availability.
 
-Negative test: Change an external support system to unavailable support system.
+Negative test: Change an external support system to an unavailable support system.
 
 === 1.3 – Payment
 Actor: The system.
@@ -658,20 +658,20 @@ Pre-condition: None.
 Post-condition: None.
 
 Main flow:
-              1- The store manager choose an action which he has the permission to do.
+              1- The store manager chooses an action that he has permission to do.
               2- The store manager do that action.
 Alternative flow:
-              1- The store manager choose an action which he hasn't have the permission to do.
+              1- The store manager chooses an action that he hasn't have permission to do.
               2- The store manager gets denied and doesn't make the action.
 
-Positive test: The store manager preforms an action he has the permission to do. 
+Positive test: The store manager performs an action he has permission to do. 
 
-Negative test: The store manager preforms an action he hasn't have the permission to do.
+Negative test: The store manager performs an action he hasn't have permission to do.
 
 
 
 == Part 6 – system manager
-=== 6.4 – getting information on purchases history of stores and costumers
+=== 6.4 – getting information on the purchases history of stores and costumers
 Actor:  System manager. 
 
 Pre-condition: None.
@@ -679,15 +679,15 @@ Pre-condition: None.
 Post-condition: None.
 
 Main flow:
-              1- The system manager choose stores and customers which he wants to see their purchase history.          
+              1- The system manager chooses stores and customers for which he wants to see their purchase history.          
               2- The system manager gets the purchase history of the store/customer.
 Alternative flow:
-              1- The system manager chooses stores and customers which he wants to see their purchase history.  
+              1- The system manager chooses stores and customers for which he wants to see their purchase history.  
               2- The system manager doesn't get any purchase information.
 
-Positive test: The system manager chooses a store/customer who have purchase history.
+Positive test: The system manager chooses a store/customer who has a purchase history.
 
-Negative test: The system manager chooses a store/customer who doesn’t have purchase history.
+Negative test: The system manager chooses a store/customer who doesn’t have a purchase history.
 
 
 
@@ -701,24 +701,24 @@ Actors: User, store owner, store manager.
 
 Pre-condition: None.
 
-Post-condition: The user pay the amount of the purchase or decline.
+Post-condition: The user pays the amount of the purchase or declines.
 
 Main flow:
-              1- The user choose a purchase option and go through the instruction of the option.
-              2- The user get the final amount to pay. 
-              3- the transaction details get transfer to the payment system.
+              1- The user chooses a purchase option and goes through the instruction of the option.
+              2- The user gets the final amount to pay. 
+              3- the transaction details get transferred to the payment system.
               4- The payment system approves the transaction.
               5- The user gets the approval.
 Alternative flow:
-              1- The user chooses a purchase option and go through the instruction of the option.
-              2- The user get the final amount to pay. 
-              3- The transaction details get transfer to the payment system.
+              1- The user chooses a purchase option and goes through the instruction of the option.
+              2- The user gets the final amount to pay. 
+              3- The transaction details get transferred to the payment system.
               4- The payment system disapproves the transaction.
-              5- The user gets the disapproval.
+              5- The user gets disapproval.
 
-Positive test: The user choose a purchase option, get the final amount, enters his payment details, and the payment system approve his payment.
+Positive test: The user chooses a purchase option, gets the final amount, enters his payment details, and the payment system approves his payment.
 
-Negative test: The user choose a purchase option, get the final amount, enters his payment details, and the payment system disapprove his payment.
+Negative test: The user chooses a purchase option, gets the final amount, enters his payment details, and the payment system disapproves his payment.
 
 === 7.2 – discount
 Actor: Store owner.
@@ -728,7 +728,7 @@ Pre-condition: None.
 Post-condition: The discount was added to the products\store.
 
 Main flow:
-              1- The store owner choose the discount details.
+              1- The store owner chooses the discount details.
               2- The store owner add the discount to the products\store.
 Alternative flow: None.
 
@@ -749,16 +749,16 @@ Actor: The system.
 
 Pre-condition: None.
 
-Post-condition: All the correctness constrains are taking place. 
+Post-condition: All the correctness constraints are taking place. 
  
 Main flow:
-              1- An action in the system preformed.
-              2- All the correctness constrains are taking place.
+              1- An action in the system performed.
+              2- All the correctness constraints are taking place.
               3- The system can continue and perform the next action.
 Alternative flow:
-              1- An action in the system preformed.
-              2- At least one of the correctness constrains doesn't taking place.
-              3- The system gets blocked until all the correctness constrains will take place
+              1- An action in the system performed.
+              2- At least one of the correctness constraints doesn't take place.
+              3- The system gets blocked until all the correctness constraints will take place
 
 Positive test: None.
 
@@ -772,7 +772,7 @@ Pre-condition: None.
 Post-condition: None.
 
 Main flow:
-              1- All the unique identification are not exposed to the users and cannot be recover.
+              1- All the unique identifiers are not exposed to the users and cannot be recovered.
 Alternative flow: None.
 
 Positive test: None.
