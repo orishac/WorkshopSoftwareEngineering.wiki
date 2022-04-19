@@ -241,7 +241,7 @@ Pre-conditions: User is logged in.
 
 Post-conditions: None.
 
-Parameters: Product name, Category, Key words, Price range, Product rating, Store rating.
+Parameters: Product name, Category, Price range, Product rating, Store rating.
 
 Main flow:
           1- For each product exists in the system's database:
