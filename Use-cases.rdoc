@@ -374,7 +374,7 @@ Alternative flow:
 
 Positive test:  User tries to open a new store with valid information.
 
-Negative test: User tries to open a new store with valid information.
+Negative test: User tries to open a new store with invalid information.
 
 
 == Part 4 - Actions of a store owner
