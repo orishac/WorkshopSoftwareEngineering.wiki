@@ -150,6 +150,7 @@ Alternative flow:
          3- User is now logged in to the system as a guest.
 
 Positive test: The user tries to login.
+
 Negative test: The user tries to login while system is not initialized
 
 === 2.2 Guest disconnect
