@@ -1,6 +1,5 @@
 = Version 1
-== Domain 
-=== Service Level Requirement
+== Service Level Requirement
 Requirement Number 1 - Done
 
 Requirement Number 2 - Done
@@ -8,9 +7,9 @@ Requirement Number 2 - Done
 Requirement Number 5 - Need to be added
 
 Requirement Number 9 - Done
-=== Functionality Requierments
+== Functionality Requierments
 
-((*System Requirements:*))
+=== System Requirements:
 
 Requirement Number 1 - Done
 
@@ -18,7 +17,7 @@ Requirement Number 3 - Done
 
 Requirement Number 4 - Done
 
-((*User Requirements:*))
+=== User Requirements:
 
 All the requirments specified are done.
 == Testing
