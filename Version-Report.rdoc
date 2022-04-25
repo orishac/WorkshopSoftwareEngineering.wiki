@@ -1,0 +1,26 @@
+= Version 1
+== Domain 
+=== Service Level Requirement
+Requirement Number 1 - Done
+
+Requirement Number 2 - Done
+
+Requirement Number 5 - Need to be added
+
+Requirement Number 9 - Done
+=== Functionality Requierments
+((*System Requirements:*))
+
+Requirement Number 1 - Done
+
+Requirement Number 3 - Done
+
+Requirement Number 4 - Done
+
+((*User Requirements:*))
+
+All the requirments specified are done.
+== Testing
+=== Acceptecnce Tests
+=== Unit and Intergration Tests
+The developeres written and checked their own code using both Unit Tests and Integration Tests
