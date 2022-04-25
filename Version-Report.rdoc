@@ -7,7 +7,7 @@ Requirement Number 2 - Done
 Requirement Number 5 - Need to be added
 
 Requirement Number 9 - Done
-== Functionality Requierments
+== Functionality Requirements
 
 === System Requirements:
 
@@ -19,7 +19,7 @@ Requirement Number 4 - Done
 
 === User Requirements:
 
-All the requirments specified are done.
+All the requirements specified are done.
 == Testing
 === Acceptecnce Tests
 === Unit and Intergration Tests
