@@ -19,8 +19,12 @@ Requirement Number 4 - Done
 
 === User Requirements:
 
-All the requirements specified are done.
+All the requirements specified are done except 4.9.
 == Testing
 === Acceptecnce Tests
 === Unit and Intergration Tests
 The developeres written and checked their own code using both Unit and Integration Tests
+
+== Extras
+SC Model: Need to be done
+Diagrams Update: Need to be done
