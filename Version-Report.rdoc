@@ -23,4 +23,4 @@ All the requirements specified are done.
 == Testing
 === Acceptecnce Tests
 === Unit and Intergration Tests
-The developeres written and checked their own code using both Unit Tests and Integration Tests
+The developeres written and checked their own code using both Unit and Integration Tests
