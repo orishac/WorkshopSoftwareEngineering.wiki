@@ -26,7 +26,7 @@ All the requirements specified are done except 4.9.
 The developeres written and checked their own code using both Unit and Integration Tests
 
 == Extras
-SC Model: Need to be done
+SC Model: Done
 
 == Need to be added
 Threads
