@@ -8,7 +8,8 @@ Welcome to the WorkshopSoftwareEngineering wiki!
 
 
 
-[WorkShopDiagram-Page-1.drawio.pdf](https://github.com/orishac/WorkshopSoftwareEngineering/files/8571761/WorkShopDiagram-Page-1.drawio.pdf)
+
+![WorkShopDiagram-Page-1](https://user-images.githubusercontent.com/63972323/165513704-9cd87412-b873-4ed7-b882-5d3d0801936d.jpg)
 
 
 # State Charts
