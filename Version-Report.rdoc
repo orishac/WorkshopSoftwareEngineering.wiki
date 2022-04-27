@@ -23,7 +23,7 @@ All the requirements specified are done except 4.9.
 == Testing
 === Acceptecnce Tests
 
-For every requirement that has been covered by the developer's code, an acceptance test has been written and checked.
+For every requirement that has been covered by the developer's code, an acceptance test was written and checked.
 
 === Unit and Intergration Tests
 The developeres written and checked their own code using both Unit and Integration Tests
