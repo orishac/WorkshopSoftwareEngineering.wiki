@@ -7,9 +7,7 @@ Welcome to the WorkshopSoftwareEngineering wiki!
 ![WorkShopDiagram-Page-1](https://user-images.githubusercontent.com/63972323/165948459-df5a478c-c7a6-40ee-b99c-0c81e0e542c0.jpg)
 
 
-
-
-![WorkShopDiagram-Page-2](https://user-images.githubusercontent.com/63972323/165948478-a23e4e02-8bf0-46c1-b8ed-6b2fc73954e0.jpg)
+![WorkShopDiagram-Page-2 (1)](https://user-images.githubusercontent.com/63972323/165948670-6fd56405-c914-447a-b829-1a0d2fcef758.jpg)
 
 
 
