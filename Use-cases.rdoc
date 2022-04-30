@@ -140,6 +140,8 @@ Pre-conditions: User not logged as guest user already.
 
 Post-conditions: User is logged in as a guest.
 
+Parameters: None.
+
 Main flow:
           1- User enters a unique username.
           2- User is now logged in to the system as a guest.
@@ -160,6 +162,8 @@ Pre-conditions: User is logged in as a guest.
 
 Post-conditions: User is logged out of the system.
 
+Parameters: Username
+
 Main flow:
           1- Guest logged out.
           2- Go back to start activity.
@@ -176,7 +180,7 @@ Pre-conditions: User logged in as guest.
 
 Post-conditions: The user is now a member but is still not logged in.
 
-Parameters: Personal Information, Password.
+Parameters: Username, Password, phone number, bank account number, bank branch number, country.
 
 Main flow:
            1- User enters personal information and password and try to register.
@@ -220,7 +224,7 @@ Pre-conditions: User is logged in.
 
 Post-conditions: None.
 
-Parameters: None.
+Parameters: StoreID, UserID.
 
 Main flow:
           1. For all stores registered in the system:
@@ -241,7 +245,7 @@ Pre-conditions: User is logged in.
 
 Post-conditions: None.
 
-Parameters: Product name, Category, Price range, Product rating, Store rating.
+Parameters: Product name/Category/Price range/Keywords.
 
 Main flow:
           1- For each product exists in the system's database:
@@ -262,7 +266,7 @@ Pre-conditions: User is logged in.
 
 Post-conditions: Bag of the given user contains the desired product.
 
-Parameters: Store information, Product information.
+Parameters: StoreID, ProductID, UserID, Quantity.
 
 Main flow:
           1. The user request to add the product to his bag.
@@ -283,6 +287,8 @@ Pre-conditions: User is logged in.
 
 Post-conditions: None.
 
+Parameters: UserID
+
 Main flow:
            1- User request to get information on his personal cart.
            2- Display all bags and products in the user’s cart.
@@ -299,6 +305,8 @@ Actor: User.
 Pre-conditions: User is logged in.
 
 Post-conditions: The chosen product's fields are updated.
+
+Parameters: Will be added
 
 Main flow:
           1- User request to get information on his personal cart.
@@ -322,7 +330,7 @@ Pre-conditions: User is logged in ,Payment system is initialized.
 
 Post-conditions: cart is empty.
 
-Parameters: Payment information.
+Parameters: UserID, Bank Account Number, Bank Account branch
 
 Main flow:
           1- All the products that are in the user's cart are in stock.
@@ -349,6 +357,8 @@ Pre-condition: User is a member.
 
 Post-condition: User is a guest.
 
+Parameters: UserID
+
 Main flow:
               1- Changing user status from member to guest.
 Alternative flow: None.
@@ -363,6 +373,8 @@ Actor: User.
 Pre-condition: User is a member.
 
 Post-condition: A new store is open, and the user is the store owner.
+
+Parameters: Store name, Founder's UserID, Account num, branch, country, city, street, apartment_num, zip_code
 
 Main flow:
               1- User open the store with valid information.
@@ -385,6 +397,8 @@ Pre-conditions: The new product does not exist in the store stock.
 
 Post-conditions: The new product is now available at the store stock.
 
+Parameters: store_id, user_id, name, price, category, key_words
+
 Main flow:
            1- The store owner chooses the "add new product" option to the store's stock.                  
            2- The store owner fills in the appropriate fields for the new product.
@@ -406,6 +420,8 @@ Pre-conditions: The product exists in the store stock.
 
 Post-conditions: The product is not available anymore at the store stock.
 
+Parameters: store_id, user_id, productID
+
 Main flow: 
      1- The store owner choose the "Remove product" option.              
      2- The product was removed from the store stock.  
@@ -421,6 +437,8 @@ Actors: store owner.
 Pre-conditions: The product exists in the store stock.
 
 Post-conditions: Update product details.
+
+Parameters: user_id, store_id, prod_id, new_name/new_category/new_price
 
 Main flow: 
      1- The store owner choose the "Edit product" option.              
@@ -548,7 +566,10 @@ Negative test: The store owner requests the purchase and discount policy for the
 Actors: Store owner.
 
 Pre-conditions: The chosen user is a member and is not already a store owner of the same store as the actor.
+
 Post-conditions: The chosen member is now also a store owner of the same store as the actor.
+
+Parameters: store_id, assigner_id, assignee_id
 
 Main flow: 
           1- The store owner chooses a member.   
@@ -569,6 +590,8 @@ Pre-conditions: The chosen user is a member and is not already a store manager o
 
 Post-conditions: the chosen member is now a store manager of the same store as the actor.
 
+Parameters: store_id, assigner_id, assignee_id
+
 Main flow: 
            1- The store owner chooses a member.       
            2- The store owner appoints the chosen member to be a beginner store manager.
@@ -587,6 +610,8 @@ Pre-conditions: The chosen store manager was appointed by the actor.
 
 Post-conditions: The chosen manager's management options are updated.
 
+Parameters: store_id, assigner_id, assignee_id
+
 Main flow: 
           1- The store owner chooses a store manager that he appoints.   
           2- The store owner adds and updates the management options of the chosen manager with valid options.
@@ -604,6 +629,8 @@ Actors: Store owner.
 Pre-conditions: Existing store
 
 Post-conditions: The products of an inactive store are not included in the results of product search in the market and users who are not store owners or managers administrators cannot get information about a closed store.
+
+Parameters: UserID, StoreID
 
 Main flow: 
           1- The store owner choose the option of "close store".
@@ -638,6 +665,8 @@ Actors: Store owner.
 Pre-conditions: - None.
 
 Post-conditions: - None.
+
+Parameters: store_id, user_id
 
 Main flow: 
           1- The store owner gets all the information about the purchase history in the store.
