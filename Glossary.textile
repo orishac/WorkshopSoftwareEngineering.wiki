@@ -6,14 +6,6 @@
 **Store Owner**: A member that was assigned by the founder of the store to be an owner.
 **Store Manager**: A member that was assigned by a store owner. Has permissions that the store
                             owner who assigned him gave him.
-**Purchase policy**: defines who is allowed to buy products in the store, what are the possible
-                              purchase routes, And what the rules apply to them.
-**Purchase type**: There are several options for purchasing products in the store. 
-                            Different products can be sold in different types of purchase, as long as the
-                            type of purchase is made possible by the purchase policy.
-**Discount type**: defines who is eligible for a discount, what types of discounts are available,
-                            and what the applicable rules are on them.
-
 **System Manager**: A member that is responsible for all the other users and stores of the system.
                                 Also, is responsible for external services such as product supply and debt
                                 collection.
@@ -23,3 +15,10 @@
 **Delivery System**:An external system that is in charge of deliveries to users.
 **Store Transaction**: Completed purchase of a user from a specific store. 
 **User Transaction**: A collection of store transactions of a user in the same purchase.
+**Purchase policy**: Defines who is allowed to buy products in the store, what are the possible
+                              purchase routes, And what the rules apply to them.
+**Purchase type**: There are several options for purchasing products in the store. 
+                            Different products can be sold in different types of purchase, as long as the
+                            type of purchase is made possible by the purchase policy.
+**Rule**: Defines who is eligible for a discount, and what types of discounts are available.
+**Discount**: Decrease in percentage of the price of a product, category, or store, Based on its rules.
