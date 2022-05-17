@@ -15,10 +15,12 @@
 **Delivery System**:An external system that is in charge of deliveries to users.
 **Store Transaction**: Completed purchase of a user from a specific store. 
 **User Transaction**: A collection of store transactions of a user in the same purchase.
+**Transaction History**: All previous purchases of a user, or purchases from a store.
 **Purchase policy**: Defines who is allowed to buy products in the store, what are the possible
                               purchase routes, And what the rules apply to them.
 **Purchase type**: There are several options for purchasing products in the store. 
                             Different products can be sold in different types of purchase, as long as the
                             type of purchase is made possible by the purchase policy.
 **Rule**: Defines who is eligible for a discount, and what types of discounts are available.
-**Discount**: Decrease in percentage of the price of a product, category, or store, Based on its rules.
+**Simple Discount**: Decrease in percentage of the price of a product, category, or store.
+**Condition Discount**: Simple discount with a rule. Can also be a composition of simple discounts, or conditional discounts recursively.
