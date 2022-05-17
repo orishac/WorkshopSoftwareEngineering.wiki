@@ -3,12 +3,9 @@ Welcome to the WorkshopSoftwareEngineering wiki!
 # Diagrams
 [White Board & Architecture Diagrams](https://app.diagrams.net/#G17BJw2IBWnFoFAKGehMRZMHDyqTJKKCbz)
 
+![WorkShopDiagram-Page-1](https://user-images.githubusercontent.com/63972323/168852006-4c6f134d-be89-40e0-9e06-41ef3a6380c5.jpg)
 
-![WorkShopDiagram-Page-1](https://user-images.githubusercontent.com/63972323/165948459-df5a478c-c7a6-40ee-b99c-0c81e0e542c0.jpg)
-
-
-![WorkShopDiagram-Page-2 (1)](https://user-images.githubusercontent.com/63972323/165948670-6fd56405-c914-447a-b829-1a0d2fcef758.jpg)
-
+![WorkShopDiagram-Page-2](https://user-images.githubusercontent.com/63972323/168852053-6e43e1d4-89a2-4a29-bdc6-2daa547c2cba.jpg)
 
 # State Charts
 
