@@ -46,21 +46,27 @@ Expand Tests
 == Service Level Requirement
 
 Requirement Number 3 - Done
+
 Requirement Number 3.4 - Done
+
 Requirement Number 3.5 - Done
 
 
 == Functionality Requirements
 
 Requirement Number 4.2 - Done
+
 Requirement Number 4.5 - Done
+
 Requirement Number  6.2  Done
+
 Requirement Number 1.5 & 1.6 - Need to be added
 
 === System Requirements:
 
 
 Requirement Number 5 - Need to be added
+
 Requirement Number 6 - Need to be added
 
 
@@ -79,6 +85,7 @@ The developeres written and checked their own code using both Unit and Integrati
 
 == Web
 
+Support all functionality that backend supports
 == Extras
 
 
