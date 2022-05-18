@@ -4,7 +4,7 @@ Requirement Number 1 - Done
 
 Requirement Number 2 - Done
 
-Requirement Number 5 - Need to be added
+Requirement Number 5 - Done
 
 Requirement Number 9 - Done
 == Functionality Requirements
@@ -32,22 +32,36 @@ The developeres written and checked their own code using both Unit and Integrati
 SC Model: Done
 
 == Need to be added
-Threads
+Threads - Done
 
-ErrorLog
+ErrorLog -Done
 
-Discount
+Discount - Done
 
-Policy
+Policy - Done
 
 Expand Tests
 
 = Version 2
 == Service Level Requirement
 
+Requirement Number 3 - Done
+Requirement Number 3.4 - Done
+Requirement Number 3.5 - Done
+
+
 == Functionality Requirements
 
+Requirement Number 4.2 - Done
+Requirement Number 4.5 - Done
+Requirement Number  6.2  Done
+Requirement Number 1.5 & 1.6 - Need to be added
+
 === System Requirements:
+
+
+Requirement Number 5 - Need to be added
+Requirement Number 6 - Need to be added
 
 
 
@@ -61,6 +75,8 @@ Expand Tests
 
 === Unit and Intergration Tests
 
+The developeres written and checked their own code using both Unit and Integration Tests
+
 == Web
 
 == Extras
@@ -68,3 +84,4 @@ Expand Tests
 
 == Need to be added
 
+Notification
