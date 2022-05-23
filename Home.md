@@ -6,7 +6,9 @@ Welcome to the WorkshopSoftwareEngineering wiki!
 ![WorkShopDiagram-Page-1 (1)](https://user-images.githubusercontent.com/63972323/168853584-85685107-68c2-4a73-ad88-beb2d1b19c90.jpg)
 
 
-![WorkShopDiagram-Page-2](https://user-images.githubusercontent.com/62713593/169694989-4c370ba9-6141-4dd8-92ba-7887383c1521.jpg)
+![WorkShopDiagram-Page-2 (1)](https://user-images.githubusercontent.com/62713593/169759009-a2f72dda-ae39-4f0c-b6ad-0ff04d486f34.jpg)
+
+
 
 # State Charts
 
