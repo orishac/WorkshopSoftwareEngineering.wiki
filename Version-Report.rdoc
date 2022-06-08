@@ -97,21 +97,27 @@ Notification
 == Service Level Requirement
 
 
-Requirement Number 6
+Requirement Number 6 - Done
 
-Requirement Number 8
+Requirement Number 8 - Done
 
 
 == Functionality Requirements
 
-Requirement Number 1.1
+Requirement Number 1.1 - Done
 
-Requirement Number 1.3 & 1.4
+Requirement Number 1.3 & 1.4 - Done
 
-Requirement Number 1.5 & 1.6
+Requirement Number 1.5 & 1.6 - Done
 
 == Testing
 === Acceptecnce Tests
+
+All the tests run with succeed rate of ~95% 
+
+Added tests for saved notifications
+
+Expanded tests for discounts and rules
 
 === Unit and Intergration Tests
 
@@ -119,8 +125,12 @@ The developeres written and checked their own code using both Unit and Integrati
 
 == Web
 
-== Extras
+Added Notifications
 
+Added support for displaying discounts and rules
 
 == Need to be added
 
+Add offer purchase amount
+
+expand caching
